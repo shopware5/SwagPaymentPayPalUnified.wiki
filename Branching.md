@@ -1,4 +1,4 @@
-# General information
+## General information
 
 If you are working on a new ticket, create a new branch, which follows our naming convention: ISSUE_NUMBER/short-description. Remember to write everything in lower case. Examples:
 
